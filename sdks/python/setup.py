@@ -1,5 +1,7 @@
 from setuptools import setup, find_packages
 
+import utils.transport
+import utils.session
 setup(
     name="stellar-alerts-webhook",
     version="0.1.0",
